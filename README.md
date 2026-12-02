@@ -23,4 +23,4 @@ node main.ts
 - **Squarely the excuse:** the plate spinning, the light, the beep — every visible sign the microwave *did* work, named one by one.
 - **Surprise:** the punchline reframes the failure as a job-description technicality, not a breakdown.
 - **Deadpan, appliance voice:** the microwave is not sorry, not tired, just calmly reporting that heating was never its department.
-- **One line, one sentence, kitchen-friendly:** 117 characters, no hashtag, no stage direction.
+- **One line, one sentence, kitchen-friendly:** 115 characters, no hashtag, no stage direction.
